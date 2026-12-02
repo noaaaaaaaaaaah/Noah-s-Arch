@@ -14,7 +14,7 @@ new () { \
 
 selected () { \
   choice=$(
-    echo "New|$(find $folder -type f -printf '%T@ %P|' | sort -nr | cut -d' ' -f2-)" | rofi -sep "|" -dmenu -lines 5 -i -p "Choose note or create new "
+    echo "New|$(find $folder -type f -printf '%P|'| sort -nr | cut -d' ' -f2-)" | rofi -sep "|" -dmenu -lines 5 -i -p "Choose note or create new "
   )
   case $choice in
     New) new ;;

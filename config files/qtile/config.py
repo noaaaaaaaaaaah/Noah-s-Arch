@@ -64,7 +64,7 @@ keys = [
     Key([mod, "control", "shift"], "Tab", lazy.prev_layout(), desc="Previous layout"),
 
     
-    ##GROUP KEYPAD BIND
+    ##GROUP "KEYPAD" BIND
     Key([mod], "ampersand", lazy.group["1"].toscreen()),
     Key([mod], "eacute", lazy.group["2"].toscreen()),
     Key([mod], "quotedbl", lazy.group["3"].toscreen()),
@@ -98,6 +98,7 @@ keys = [
     Key([mod], "e", lazy.spawn("nemo"), desc="Launch File Manager"),
     Key([mod], "c", lazy.spawn("alacritty -e nmtui"), desc="Launch Network Manager"),
     Key([mod], "m", lazy.spawn("alacritty -e mc"), desc="Launch Midnight Commander"),
+    Key([mod], "v", lazy.spawn("alacritty -e wiremix"), desc="Launch Midnight Commander"),
     Key([mod], "q", lazy.spawn("firefox"), desc="Launch Firefox"),
 
     Key([mod], "s", lazy.spawn("sh /usr/sbin/rofipowermenu.sh"), desc="Script Rofi Power Menu"),
